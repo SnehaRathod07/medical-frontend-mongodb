@@ -1,0 +1,1 @@
+export const backEndURL = "https://medical-backend-mongodb.vercel.app"
